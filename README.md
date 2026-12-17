@@ -103,7 +103,7 @@ The model projected continued ridership growth with substantial seasonal variati
 - `station_flow_heatmap.py` — hourly station flow visualization
 
 ### Supporting Files
-- `final_report.pdf` — complete project report
+- `final-report.pdf` — complete project report
 - Source CSV files — public MBTA ridership datasets used throughout the analysis
 
 ## Tools

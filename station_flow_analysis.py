@@ -5,7 +5,7 @@ from matplotlib.ticker import FuncFormatter
 from matplotlib.patches import Patch
 
 # Load the data
-df = pd.read_csv("Fall_2024_MBTA_Rail_Ridership_by_Hour%2C_Route_Line%2C_and_Stop.csv")
+df = pd.read_csv("Fall_2024_MBTA_Rail_Ridership_by_Hour_Route_Line_and_Stop.csv")
 
 # Set style for plots
 sns.set_style("whitegrid")
@@ -115,4 +115,4 @@ def plot_top_stations_daily_ridership():
 
 
 # Run the plotting function
-plot_top_stations_daily_ridership()
+plot_top_stations_daily_ridership()

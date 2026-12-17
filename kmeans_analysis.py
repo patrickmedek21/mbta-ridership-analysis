@@ -5,7 +5,7 @@ from sklearn.preprocessing import StandardScaler
 import matplotlib.lines as mlines
 
 # Load the dataset with the correct file name
-file_path = 'Fall_2024_MBTA_Rail_Ridership_by_Hour%2C_Route_Line%2C_and_Stop.csv'  # Corrected file path
+file_path = 'Fall_2024_MBTA_Rail_Ridership_by_Hour_Route_Line_and_Stop.csv'
 df = pd.read_csv(file_path)
 
 # Filter for Fall 2024 and the Northeastern stop
@@ -87,4 +87,4 @@ for cluster, color in zip(range(3), colors):
 fig.legend(handles=cluster_direction_handles, loc='center right', title="Clusters and Directions", fontsize=10)
 
 # Display the plot
-plt.show()
+plt.show()
